@@ -1,0 +1,16 @@
+torch
+torchvision
+timm
+transformers
+peft
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+Pillow
+ImageHash
+tqdm
+jupyter
+ipykernel
+psutil

@@ -1,13 +1,24 @@
+import os
 from pathlib import Path
+
 
 # Project directory
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 
+
 # Dataset directories
 DATA_DIR = PROJECT_ROOT / "data"
-RAW_DIR = DATA_DIR / "raw"
+
+RAW_DIR = Path(
+    os.environ.get(
+        "PLANT_DATA_DIR",
+        str(DATA_DIR / "raw")
+    )
+)
+
 PROCESSED_DIR = DATA_DIR / "processed"
 SPLITS_DIR = DATA_DIR / "splits"
+
 
 # Dataset information
 DATASET_ID = "tywbtsjrjv"
@@ -24,6 +35,8 @@ DOWNLOAD_URL = (
     f"{DATASET_ID}/files/{FILE_ID}/file_downloaded"
 )
 
+
+# Dataset verification
 EXPECTED_SIZE = 868032562
 
 EXPECTED_SHA256 = (
@@ -31,6 +44,12 @@ EXPECTED_SHA256 = (
     "d0d59e7cc7c35bcf5a8f50349b90ff0"
 )
 
+# Dataset file locations
 ZIP_PATH = RAW_DIR / DATASET_FILENAME
 
-EXTRACT_DIR = RAW_DIR / "plant_disease_dataset"
+EXTRACT_DIR = Path(
+    os.environ.get(
+        "PLANT_EXTRACT_DIR",
+        str(RAW_DIR / "plant_disease_dataset")
+    )
+)

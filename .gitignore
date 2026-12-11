@@ -1,13 +1,23 @@
 .venv/
+venv/
 __pycache__/
+*.pyc
 .ipynb_checkpoints/
 .DS_Store
+Thumbs.db
 .env
+.vscode/
 
 data/raw/
-data/processed/
+data/extracted/
+data/processed/*
+!data/processed/dataset_splits.csv
+
+models/
 outputs/checkpoints/
 
 *.pth
 *.pt
 *.safetensors
+*.zip
+*.log

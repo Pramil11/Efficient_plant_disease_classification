@@ -1,0 +1,32 @@
+{
+    "model": "ViT-Tiny + LoRA",
+    "seed": 123,
+    "learning_rate": 0.001,
+    "epochs": 5,
+    "batch_size": 64,
+    "weight_decay": 0.01,
+    "total_parameters": 5649676,
+    "trainable_parameters": 117926,
+    "trainable_percentage": 2.08730553752109,
+    "best_validation_macro_f1": 0.9924183411553414,
+    "best_epoch": 5,
+    "final_validation_accuracy": 0.9945859480743202,
+    "final_validation_loss": 0.01768361650679136,
+    "training_time_seconds": 1355.9299720059998,
+    "peak_gpu_memory_gb": 0.9606466293334961,
+    "gpu": "Tesla T4",
+    "pytorch_version": "2.14.1+cu130",
+    "torchvision_version": "0.29.1+cu130",
+    "dataloader_workers": 0,
+    "model_size_mb": 22.705099,
+    "lora_rank": 8,
+    "lora_alpha": 16,
+    "lora_dropout": 0.05,
+    "lora_targets": [
+        "attn.qkv",
+        "attn.proj"
+    ],
+    "timm_version": "1.0.31",
+    "peft_version": "0.22.0",
+    "adapter_size_mb": 0.483697
+}

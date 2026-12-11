@@ -1,0 +1,21 @@
+{
+    "model": "ResNet-18",
+    "seed": 42,
+    "learning_rate": 0.0001,
+    "epochs": 5,
+    "batch_size": 64,
+    "weight_decay": 0.01,
+    "total_parameters": 11196006,
+    "trainable_parameters": 11196006,
+    "trainable_percentage": 100.0,
+    "best_validation_macro_f1": 0.993587646518575,
+    "best_epoch": 5,
+    "final_validation_accuracy": 0.9960625076904147,
+    "final_validation_loss": 0.015157872290091853,
+    "training_time_seconds": 1064.2663213790001,
+    "peak_gpu_memory_gb": 0.9918041229248047,
+    "gpu": "Tesla T4",
+    "pytorch_version": "2.14.1+cu130",
+    "torchvision_version": "0.29.1+cu130",
+    "model_size_mb": 44.866123
+}
